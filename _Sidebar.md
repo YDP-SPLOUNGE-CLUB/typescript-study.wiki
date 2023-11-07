@@ -1,3 +1,3 @@
-- 1
+- [1](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LHS)
 - 2
 - 3

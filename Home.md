@@ -1,1 +1,1 @@
-Welcome to the typescript-study wiki!
+안녕하세요. TypeScript 스터디 위키 페이지 입니다!

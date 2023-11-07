@@ -1,3 +1,6 @@
-- [1](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LHS)
-- 2
-- 3
+# LHS
+- 이펙티브 타입스크립트
+
+# JKS
+- 인프런 타입스크립트 올인원
+- 러닝 타입스크립트

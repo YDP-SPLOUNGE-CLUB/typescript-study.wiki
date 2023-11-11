@@ -1,5 +1,5 @@
 # LHS
-## [🚀 Effective Typescript](LHS‐Navigation)
+#### [🚀 Effective Typescript](LHS‐Navigation)
 
 # JKS
 - 인프런 타입스크립트 올인원

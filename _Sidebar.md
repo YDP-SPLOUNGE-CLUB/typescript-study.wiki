@@ -3,7 +3,7 @@
 <details>
 <summary>이펙티브 타입스크립트</summary>
 <div>
-- [[이펙티브 타입스크립트|LHS-EffectiveTypescript-01]]
+- [[이펙티브 타입스크립트|LHS_EffectiveTypescript_01]]
 </div>
 </details>
 

@@ -2,11 +2,11 @@
 
 # Part 1. 개념
 
-## Chapter 1. 자바스크립트에서 타입스크립트로
+## [Chapter 1. 자바스크립트에서 타입스크립트로](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-1)
 
-## Chapter 2. 타입 시스템
+## [Chapter 2. 타입 시스템](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-2)
 
-## Chapter 3. 유니언과 리터럴
+## [Chapter 3. 유니언과 리터럴](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-3)
 
 ## Chapter 4. 객체
 

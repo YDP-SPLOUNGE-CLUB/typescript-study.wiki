@@ -1,7 +1,7 @@
 # LHS
-## 🚀 이펙티브 타입스크립트
+## 🚀 Effective Typescript
 <details>
-<summary>Effective Typescript</summary>
+<summary>목록</summary>
 <div>
  <ul>
    <li>[[Item01~10|LHS_EffectiveTypescript_01]]</li>

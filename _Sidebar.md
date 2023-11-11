@@ -1,9 +1,15 @@
 # LHS
 - 이펙티브 타입스크립트
 <details>
-<summary>이펙티브 타입스크립트</summary>
+<summary>EffectiveTypescript</summary>
 <div>
-- [[이펙티브 타입스크립트|LHS_EffectiveTypescript_01]]
+ <ul>
+   <li>[[Item01~10|LHS_EffectiveTypescript_01]]</li>
+   <li>[[Item11~15|LHS_EffectiveTypescript_02]]</li>
+   <li>[[Item16~20|LHS_EffectiveTypescript_03]]</li>
+   <li>[[Item21~25|LHS_EffectiveTypescript_04]]</li>
+   <li>[[Item26~30|LHS_EffectiveTypescript_05]]</li>
+ </ul>
 </div>
 </details>
 

@@ -1,5 +1,5 @@
 # LHS
-## 🚀 Effective Typescript
+## [🚀 Effective Typescript](LHS‐Navigation)
 <details>
 <summary>목록</summary>
 <div>

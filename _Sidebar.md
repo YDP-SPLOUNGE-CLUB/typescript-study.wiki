@@ -3,8 +3,7 @@
 <details>
 <summary>이펙티브 타입스크립트</summary>
 <div>
-- [[이펙티브 타입스크립트|LHS]]
-- [[이펙티브 타입스크립트|랄라]]
+- [[이펙티브 타입스크립트|LHS-EffectiveTypescript-01]]
 </div>
 </details>
 

@@ -2,8 +2,10 @@
 
 ## [타입스크립트 핸드북](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/TypescriptHandBook)
 
-## Chapter 1 ~ 3
+## [타입스크립트 Never Type](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/TypeScript-Never)
 
-## Chapter 4 ~ 6
+## [Chapter 1 ~ 3](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/InflearnTS-Chapter-1~3)
 
-## Chapter 6 ~ 9
+## [Chapter 4 ~ 6](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/InflearnTS-Chapter-4~6)
+
+## [Chapter 6 ~ 9]()

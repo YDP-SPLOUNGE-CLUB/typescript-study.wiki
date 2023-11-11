@@ -1,3 +1,5 @@
-- [Ch01](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/%EB%9E%84%EB%9D%BC)
-- [Ch02](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/%EB%9E%84%EB%9D%BC)
-- [Ch03](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/%EB%9E%84%EB%9D%BC)
+- [[Item01~10|LHS_EffectiveTypescript_01]]
+- [[Item11~15|LHS_EffectiveTypescript_02]]
+- [[Item16~20|LHS_EffectiveTypescript_03]]
+- [[Item21~25|LHS_EffectiveTypescript_04]]
+- [[Item26~30|LHS_EffectiveTypescript_05]]

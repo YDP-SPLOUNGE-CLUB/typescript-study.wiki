@@ -9,4 +9,4 @@
 
 # JKS
 - 인프런 타입스크립트 올인원
-- 러닝 타입스크립트
+- <a href="https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/JKS">러닝 타입스크립트</a>

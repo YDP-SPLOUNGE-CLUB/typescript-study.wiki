@@ -8,13 +8,13 @@
 
 ## [Chapter 3. 유니언과 리터럴](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-3)
 
-## Chapter 4. 객체
+## [Chapter 4. 객체](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-4)
 
 # Part 2. 특징
 
-## Chapter 5. 함수
+## [Chapter 5. 함수](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-5)
 
-## Chapter 6. 배열
+## [Chapter 6. 배열](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-6)
 
 ## Chapter 7. 인터페이스
 

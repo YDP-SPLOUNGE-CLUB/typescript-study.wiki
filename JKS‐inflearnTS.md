@@ -9,3 +9,5 @@
 ## [Chapter 4 ~ 6](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/InflearnTS-Chapter-4~6)
 
 ## [Chapter 7 ~ 9](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/InflearnTS-Chapter-7~9)
+
+## [Chapter 10 ~ 13](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/InflearnTS-Chapter-10~13)

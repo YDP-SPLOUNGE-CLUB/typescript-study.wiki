@@ -16,7 +16,7 @@
 
 ## [Chapter 6. 배열](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-6)
 
-## Chapter 7. 인터페이스
+## [Chapter 7. 인터페이스](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-7)
 
 ## Chapter 8. 클래스
 

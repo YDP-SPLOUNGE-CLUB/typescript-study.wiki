@@ -3,3 +3,8 @@
 - [[Item11~15|LHS_EffectiveTypescript_03]]
 - [[Item16~20|LHS_EffectiveTypescript_04]]
 - [[Item21~25|LHS_EffectiveTypescript_05]]
+- [[Item26~30|LHS_EffectiveTypescript_06]]
+- [[Item31~35|LHS_EffectiveTypescript_07]]
+- [[Item36~40|LHS_EffectiveTypescript_08]]
+- [[Item41~45|LHS_EffectiveTypescript_09]]
+- [[Item46~50|LHS_EffectiveTypescript_10]]

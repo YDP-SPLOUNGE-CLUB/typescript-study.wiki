@@ -2,4 +2,4 @@
 - [[Item06~10|LHS_EffectiveTypescript_02]]
 - [[Item11~15|LHS_EffectiveTypescript_03]]
 - [[Item16~20|LHS_EffectiveTypescript_04]]
-- [[Item21~26|LHS_EffectiveTypescript_05]]
+- [[Item21~25|LHS_EffectiveTypescript_05]]

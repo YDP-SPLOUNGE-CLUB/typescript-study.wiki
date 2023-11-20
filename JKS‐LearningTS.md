@@ -20,7 +20,7 @@
 
 ## [Chapter 8. 클래스](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-8)
 
-## Chapter 9. 타입 제한자
+## [Chapter 9. 타입 제한자](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-9)
 
 ## Chapter 10. 제네릭
 

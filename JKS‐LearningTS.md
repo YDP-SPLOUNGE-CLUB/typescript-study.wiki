@@ -22,13 +22,13 @@
 
 ## [Chapter 9. 타입 제한자](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-9)
 
-## Chapter 10. 제네릭
+## [Chapter 10. 제네릭](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-10)
 
 # Part 3. 사용법.
 
-## Chapter 11. 선언 파일
+## [Chapter 11. 선언 파일](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-11)
 
-## Chapter 12. IDE 기능 사용
+## ~~Chapter 12. IDE 기능 사용~~
 
 ## Chapter 13. 구성 옵션
 

@@ -29,7 +29,8 @@ interface Array<T> {
 
 const strings = [1,2,3].map((item) => item.toString());
 ```
-![img.png](img.png)
+![img](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/assets/87063105/0462c67d-8217-4b25-ab7c-1609f1a00294)
+
 
 위 예제에서 T는 number 이다.
 U 는 무엇일까? callbackfn 의 리턴 타입은 U 이다.

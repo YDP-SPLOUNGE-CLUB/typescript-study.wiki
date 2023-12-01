@@ -30,7 +30,7 @@
 
 ## ~~Chapter 12. IDE 기능 사용~~
 
-## Chapter 13. 구성 옵션
+## [Chapter 13. 구성 옵션](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-13)
 
 # Part 4. 한 걸음 더
 

@@ -34,6 +34,6 @@
 
 # Part 4. 한 걸음 더
 
-## Chapter 14. 구문 확장
+## [Chapter 14. 구문 확장](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/LearningTS-Chapter-14)
 
 ## Chapter 15. 타입 운영

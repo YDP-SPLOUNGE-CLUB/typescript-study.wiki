@@ -19,3 +19,5 @@
 ## [Chapter 21 ~ 23](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/InflearnTS-Chapter-21~23)
 
 ## [Chapter 24 ~ 27](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/InflearnTS-Chapter-24~27)
+
+## [Chapter 28 ~ 32](https://github.com/YDP-SPLOUNGE-CLUB/typescript-study/wiki/InflearnTS-Chapter-28~32)
